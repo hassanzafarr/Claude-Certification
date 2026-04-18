@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json; nb = json.load\\(open\\('x:/Claude Certification/001_prompt_evals.ipynb'\\)\\); [print\\(f'Cell {i}: {c[\\\\\"cell_type\\\\\"]} - {repr\\(c[\\\\\"source\\\\\"][:100]\\) if c[\\\\\"source\\\\\"] else \\\\\"empty\\\\\"}'\\) for i, c in enumerate\\(nb['cells']\\)]\")",
+      "Bash(jupyter --runtime-dir)",
+      "Bash(python -m jupyter --runtime-dir)",
+      "Bash(rm -rf \"X:/.git\")",
+      "Bash(git init *)"
+    ]
+  }
+}
